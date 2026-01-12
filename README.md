@@ -39,9 +39,10 @@ This project implements an AI-powered satellite image analysis system that can c
 
 ### Training the Model
 
-1. Run `python train_model.py` to generate synthetic satellite data and train the CNN model
-2. The trained model will be saved as `satellite_classifier.pth`
-3. The CNN-enhanced app will automatically use the saved model if available
+1. **Quick Training** (Recommended for demo): Run `python quick_train.py` to quickly train the model with minimal data
+2. **Full Training**: Run `python train_model.py` to train with more comprehensive synthetic satellite data
+3. The trained model will be saved as `satellite_classifier.pth`
+4. The CNN-enhanced app will automatically use the saved model if available
 
 ### Interactive Menu
 
@@ -66,6 +67,9 @@ Run `python run_project.py` for an interactive menu to access all versions and f
 3. **Professional UI**: Modern interface with detailed visualizations
 4. **Structured Data Output**: JSON-formatted analysis results for further processing
 5. **Comprehensive Documentation**: Professional README with usage instructions
+6. **Deep Learning Integration**: Custom CNN model for satellite imagery classification
+7. **Model Training Pipeline**: Synthetic data generation and training scripts
+8. **Deployment Ready**: Configured for GitHub and Hugging Face Spaces
 
 ## Technologies Used
 
