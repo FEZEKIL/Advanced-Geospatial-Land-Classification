@@ -1,0 +1,33 @@
+Test Coordinates for Satellite Image Collection
+==================================================
+
+CROPS AREAS:
+  Central Valley, California - Agriculture: 36.5°N, -119.5°W
+  Punjab, India - Agriculture: 31.0°N, 75.0°W
+  Iowa, USA - Corn Belt: 41.5°N, -93.6°W
+  East Anglia, UK - Agriculture: 51.5°N, 0.1°W
+
+FOREST AREAS:
+  Amazon Rainforest, Brazil: -3.0°N, -60.0°W
+  Black Forest, Germany: 48.0°N, 8.0°W
+  Pacific Northwest, USA: 45.5°N, -122.5°W
+  Finland Forests: 61.0°N, 25.0°W
+
+WATER AREAS:
+  Lake Tahoe, USA: 39.0°N, -120.0°W
+  Florida Coast, USA: 27.0°N, -82.0°W
+  French Riviera, France: 43.7°N, 7.3°W
+  Sydney Harbour, Australia: -33.9°N, 151.2°W
+
+URBAN AREAS:
+  Manhattan, New York: 40.7°N, -74.0°W
+  Tokyo, Japan: 35.7°N, 139.8°W
+  London, UK: 51.5°N, -0.1°W
+  Paris, France: 48.9°N, 2.4°W
+
+BARREN AREAS:
+  Mojave Desert, California: 36.8°N, -119.4°W
+  Dubai Desert, UAE: 25.0°N, 55.0°W
+  Australian Outback: -23.5°N, 133.5°W
+  Negev Desert, Israel: 31.5°N, 35.0°W
+
